@@ -18,14 +18,15 @@ b{font-weight:700;color:var(--ink)}
 
 /* 頁首 */
 header{border-top:4pt solid var(--ac);padding-top:12pt}
-header>div{display:flex;justify-content:space-between;align-items:flex-end;gap:20pt;padding-bottom:11pt;border-bottom:1px solid var(--line)}
-header>div>div:first-child{display:flex;flex-direction:column;gap:3pt}
-header>div>div:first-child>p:first-child{font:600 8pt 'Inter',sans-serif;letter-spacing:.16em;color:var(--ac)}
+header>div{display:grid;grid-template-columns:auto 1fr auto;column-gap:20pt;align-items:end;padding-bottom:11pt;border-bottom:1px solid var(--line)}
+header img{grid-row:1/3;width:66pt;height:88pt;object-fit:cover;border-radius:4pt}
+header>div>div:nth-of-type(1){display:flex;flex-direction:column;gap:3pt}
+header>div>div:nth-of-type(1)>p:first-child{font:600 8pt 'Inter',sans-serif;letter-spacing:.16em;color:var(--ac)}
 h1{font-size:26pt;font-weight:900;letter-spacing:.06em;line-height:1.15}
-header>div>div:first-child>p:nth-of-type(2){font-size:11pt;font-weight:500;color:var(--body)}
-header>div>div:first-child>div{display:flex;flex-wrap:wrap;gap:5pt;margin-top:5pt}
+header>div>div:nth-of-type(1)>p:nth-of-type(2){font-size:11pt;font-weight:500;color:var(--body)}
+header>div>div:nth-of-type(2){align-self:start;padding-top:2pt;display:flex;flex-direction:column;gap:5pt;font:9pt 'Inter','Noto Sans TC',sans-serif;white-space:nowrap}
+header>div>div:nth-of-type(3){grid-column:2/4;display:flex;flex-wrap:wrap;gap:5pt;margin-top:8pt}
 header span{padding:1.5pt 8pt;border-radius:999px;background:var(--ac-soft);color:#1E3A8A;font-size:8pt;font-weight:500}
-header>div>div:last-child{display:flex;flex-direction:column;gap:5pt;font:9pt 'Inter','Noto Sans TC',sans-serif;white-space:nowrap}
 header a{display:flex;align-items:center;gap:6pt}
 header svg{width:11pt;height:11pt;color:var(--ac)}
 
@@ -79,7 +80,8 @@ main li{margin:3.2pt 0}
 }
 @media screen and (max-width:760px){
   body>div{margin:0;padding:22px 18px;border-radius:0;box-shadow:none;zoom:1}
-  header>div{flex-direction:column;align-items:flex-start}
+  header>div{display:flex;flex-direction:column;align-items:flex-start;gap:10pt}
+  header>div>div:nth-of-type(3){margin-top:0}
   section[aria-label="經歷摘要"]{grid-template-columns:1fr 1fr}
   aside,aside>section:only-child{grid-template-columns:1fr}
   aside>section:only-child>h2{grid-column:auto}
@@ -91,20 +93,21 @@ main li{margin:3.2pt 0}
 
 <header>
 <div>
+<img src="photo.jpg" alt="陳緒平 大頭照">
 <div>
 <p>DATA · PROJECT · PRODUCT</p>
 <h1>陳緒平</h1>
 <p>數據分析團隊主管｜數據平台產品經理 × 專案管理</p>
+</div>
+<div>
+<a href="tel:0975191419"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"></path></svg>0975-191-419</a>
+<a href="mailto:chenhsuping@gmail.com"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"></rect><path d="m22 7-10 6L2 7"></path></svg>chenhsuping@gmail.com</a>
+</div>
 <div>
 <span>團隊領導與專案管理</span>
 <span>數據平台與工程</span>
 <span>數據治理與 AI 應用</span>
 <span>商業分析與會員經營</span>
-</div>
-</div>
-<div>
-<a href="tel:0975191419"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"></path></svg>0975-191-419</a>
-<a href="mailto:chenhsuping@gmail.com"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"></rect><path d="m22 7-10 6L2 7"></path></svg>chenhsuping@gmail.com</a>
 </div>
 </div>
 </header>
