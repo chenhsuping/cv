@@ -1,6 +1,8 @@
-"""把 陳緒平_CV.html 用 Edge 列印成 陳緒平_CV.pdf（版面樣式都寫在 HTML 的 <style> 裡）。
+"""把 陳緒平_CV.html 用 Edge 列印成 陳緒平_CV.pdf（版面樣式都寫在 HTML 的 <style> 裡），
+並複製一份成 index.html 給 GitHub Pages（cv.hsuping.org）使用。
 用法：python build_pdf.py
 """
+import shutil
 import subprocess
 from pathlib import Path
 
@@ -11,6 +13,7 @@ EDGE = r"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe"
 
 
 def main():
+    shutil.copyfile(SRC, CV / "index.html")
     before = OUT_PDF.stat().st_mtime if OUT_PDF.exists() else 0
     r = subprocess.run(
         [EDGE, "--headless=new", "--disable-gpu", "--no-pdf-header-footer",

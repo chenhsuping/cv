@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>陳緒平 履歷</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;family=Noto+Sans+TC:wght@400;500;700;900&amp;display=swap">
+<style>
+@page{size:A4;margin:13mm 14mm 15mm;
+  @bottom-left{content:"陳緒平｜履歷";font:7.5pt 'Noto Sans TC',sans-serif;color:#8A94A3}
+  @bottom-right{content:counter(page) " / " counter(pages);font:7.5pt 'Inter',sans-serif;color:#8A94A3}}
+:root{--ac:#1D4ED8;--ac-soft:#E8EEFC;--ink:#14202E;--body:#2C3A4B;--mute:#5B6676;--line:#DCE1E8}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+body{font-family:'Noto Sans TC','Inter',sans-serif;font-size:9.3pt;line-height:1.62;color:var(--ink)}
+a{color:inherit;text-decoration:none}
+b{font-weight:700;color:var(--ink)}
+
+/* 頁首 */
+header{border-top:4pt solid var(--ac);padding-top:12pt}
+header>div{display:flex;justify-content:space-between;align-items:flex-end;gap:20pt;padding-bottom:11pt;border-bottom:1px solid var(--line)}
+header>div>div:first-child{display:flex;flex-direction:column;gap:3pt}
+header>div>div:first-child>p:first-child{font:600 8pt 'Inter',sans-serif;letter-spacing:.16em;color:var(--ac)}
+h1{font-size:26pt;font-weight:900;letter-spacing:.06em;line-height:1.15}
+header>div>div:first-child>p:nth-of-type(2){font-size:11pt;font-weight:500;color:var(--body)}
+header>div>div:first-child>div{display:flex;flex-wrap:wrap;gap:5pt;margin-top:5pt}
+header span{padding:1.5pt 8pt;border-radius:999px;background:var(--ac-soft);color:#1E3A8A;font-size:8pt;font-weight:500}
+header>div>div:last-child{display:flex;flex-direction:column;gap:5pt;font:9pt 'Inter','Noto Sans TC',sans-serif;white-space:nowrap}
+header a{display:flex;align-items:center;gap:6pt}
+header svg{width:11pt;height:11pt;color:var(--ac)}
+
+/* 數字摘要 */
+section[aria-label="經歷摘要"]{display:grid;grid-template-columns:repeat(4,1fr);gap:10pt;margin:13pt 0 2pt}
+section[aria-label="經歷摘要"]>div{border-left:2.5pt solid var(--ac);padding:1pt 0 1pt 9pt}
+section[aria-label="經歷摘要"] p:first-child{font:700 19pt 'Inter',sans-serif;line-height:1.1;color:var(--ac)}
+section[aria-label="經歷摘要"] span{font-size:10pt;font-weight:600}
+section[aria-label="經歷摘要"] p:last-child{font-size:8.3pt;color:var(--mute);margin-top:2pt}
+
+/* 區塊標題 */
+h2{display:flex;align-items:center;gap:8pt;font-size:12pt;font-weight:700;margin:18pt 0 9pt;break-after:avoid}
+h2::after{content:"";flex:1;height:1px;background:var(--line)}
+
+/* 專長、證照、學歷 */
+aside{display:grid;grid-template-columns:1fr 1fr;column-gap:22pt}
+aside>section:only-child{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;column-gap:22pt;row-gap:7pt}
+aside>section:only-child>h2{grid-column:1/-1;margin-bottom:0}
+aside h3{font-size:9.8pt;font-weight:700;color:var(--ac);margin-bottom:2pt}
+aside>section:not(:only-child){display:flex;flex-direction:column;gap:5pt}
+aside>section:not(:only-child)>div p:first-child{font-weight:700}
+aside>section:not(:only-child)>div p:last-child{color:var(--mute);font-size:8.8pt}
+
+ul{padding-left:12pt;color:var(--body)}
+li{margin:2pt 0}
+li::marker{color:var(--ac);font-size:.85em}
+
+/* 工作經歷：時間軸 */
+main{margin-top:2pt}
+article{position:relative;margin-left:4pt;padding:0 0 24pt 15pt;border-left:1.5pt solid var(--line)}
+article:last-of-type{padding-bottom:2pt}
+article::before{content:"";position:absolute;left:-5.2pt;top:3.5pt;width:9pt;height:9pt;border-radius:50%;background:#fff;border:2pt solid var(--ac)}
+article>div:first-child{break-after:avoid;break-inside:avoid;margin-bottom:7pt}
+article>div:first-child>div{display:flex;justify-content:space-between;align-items:baseline;gap:10pt}
+article h3{font-size:11.5pt;font-weight:700}
+article>div:first-child>div>p{font:500 8.8pt 'Inter',sans-serif;color:var(--mute);white-space:nowrap}
+article>div:first-child>p{font-size:9.3pt;font-weight:500;color:var(--ac)}
+article>p{color:var(--body);margin-bottom:2pt}
+article>div:not(:first-child){margin-top:11pt}
+h4{break-after:avoid}
+li{break-inside:avoid}
+h4{font-size:9.6pt;font-weight:700;margin-bottom:1pt;padding-left:6pt;border-left:2pt solid var(--ac);line-height:1.3}
+h4+ul{margin-top:3pt}
+main li{margin:3.2pt 0}
+
+/* 螢幕瀏覽 */
+@media screen{
+  html{background:#EEF0F3}
+  body>div{max-width:210mm;margin:28px auto;padding:13mm 14mm 16mm;background:#fff;box-shadow:0 2px 14px rgba(20,32,46,.08);border-radius:4px;zoom:1.18}
+  a[href^="http"]{color:var(--ac);text-decoration:underline;text-underline-offset:2px}
+}
+@media screen and (max-width:760px){
+  body>div{margin:0;padding:22px 18px;border-radius:0;box-shadow:none;zoom:1}
+  header>div{flex-direction:column;align-items:flex-start}
+  section[aria-label="經歷摘要"]{grid-template-columns:1fr 1fr}
+  aside,aside>section:only-child{grid-template-columns:1fr}
+  aside>section:only-child>h2{grid-column:auto}
+}
+</style>
+</head>
+<body>
+<div>
+
+<header>
+<div>
+<div>
+<p>DATA · PROJECT · PRODUCT</p>
+<h1>陳緒平</h1>
+<p>數據分析團隊主管｜數據平台產品經理 × 專案管理</p>
+<div>
+<span>團隊領導與專案管理</span>
+<span>數據平台與工程</span>
+<span>數據治理與 AI 應用</span>
+<span>商業分析與會員經營</span>
+</div>
+</div>
+<div>
+<a href="tel:0975191419"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"></path></svg>0975-191-419</a>
+<a href="mailto:chenhsuping@gmail.com"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"></rect><path d="m22 7-10 6L2 7"></path></svg>chenhsuping@gmail.com</a>
+</div>
+</div>
+</header>
+
+<section aria-label="經歷摘要">
+<div>
+<p>4<span>+ 年</span></p>
+<p>團隊管理經驗</p>
+</div>
+<div>
+<p>10<span>+ 年</span></p>
+<p>專案管理與數據分析經驗</p>
+</div>
+<div>
+<p>2<span>+ 年</span></p>
+<p>產品設計經驗</p>
+</div>
+<div>
+<p>4<span>+ 年</span></p>
+<p>電商領域經驗</p>
+</div>
+</section>
+
+<div>
+
+<aside>
+<section>
+<h2>專長技能</h2>
+<div>
+<h3>團隊領導與專案管理</h3>
+<ul><li>從零組建數據團隊，制定職能標準與分工機制</li><li>跨技術團隊專案治理（RACI）、技術路線圖與風險控管</li><li>數據與行銷系統導入（Appier、Salesforce、iKala 等）</li><li>跨產業合作案（台新銀行、Google、東吳大學）</li></ul>
+</div>
+<div>
+<h3>數據平台與工程</h3>
+<ul><li>地端數據中台架構規劃（多源資料接入、資料湖倉存儲、查詢取用層）</li><li>Trino、Apache Pinot 資料表與索引結構設計</li><li>ETL 流程規劃</li><li>前端事件埋點追蹤架構規劃</li></ul>
+</div>
+<div>
+<h3>數據治理與 AI 應用</h3>
+<ul><li>數據治理政策與品質檢核標準（SLA）</li><li>Schema 變更監控、異常告警與權限設計（IAM）</li><li>數據平台成本治理（FinOps）與服務定價模型</li><li>LLM 工作流導入、AI 輔助異常診斷與 SQL 自動審計</li></ul>
+</div>
+<div>
+<h3>商業分析與會員經營</h3>
+<ul><li>會員分群與流失預警模型（RFM、CAI、會員生命週期）</li><li>會員標籤應用、移轉活動與分眾溝通</li><li>商品／會員貼標與個人化推薦</li><li>UX 漏斗、廣告流量分析與 A/B Test</li><li>即時營運戰情室、關鍵指標儀表板與警示通知系統</li><li>消費者洞察、市場調查與趨勢研究</li><li>促銷活動規劃、關鍵字廣告與溝通文案</li></ul>
+</div>
+</section>
+</aside>
+
+<main>
+
+<h2>工作經歷</h2>
+
+<article>
+<div>
+<div>
+<h3>日新軟體</h3>
+<p>2024/02 – 迄今</p>
+</div>
+<p>數據分析團隊主管 &amp; 數據平台產品經理</p>
+</div>
+<p>帶領 3 人數據分析團隊，負責商業分析與平台營運，並兼任企業級自助式數據平台的產品與專案經理，統籌數據中台規劃、數據治理標準、成本治理與 AI 流程落地。</p>
+<div><h4>數據中台架構規劃與產品設計（0 → 1）</h4>
+<ul><li><b>數據中台模組規劃</b>：深度參與自建地端企業級數據倉儲平台從 0 到 1 的核心架構定義，平台日均處理 1.5 TB 以上資料；基於 Kafka、Flink、Hadoop 等技術堆疊，規劃多源資料接入、資料湖倉存儲、應用層產品與權限設計（IAM）的端到端資料產品藍圖。</li><li><b>底層查詢架構與追蹤規範</b>：主導跨系統標準化事件追蹤架構，並為 Trino、Apache Pinot 規劃資料表與索引結構，支援多客戶（Multi-tenant）場景高效取用數據。</li></ul></div>
+<div><h4>數據治理、品質標準與成本優化（FinOps）</h4>
+<ul><li><b>數據品質與更新即時性治理</b>：建立企業級數據治理規範與品質檢核標準（SLA），運用自動化排程建立跨資料庫的欄位結構（Schema）變更比對、資料更新即時性監控及異常告警系統，減少 40% 以上人工巡檢時間。</li><li><b>數據中台成本治理與單位經濟效益（FinOps）</b>：從零建置數據平台成本拆解與資源觀測體系，追蹤各模組與各客戶的算力與存儲耗損（Unit Economics）；透過重構低效 SQL 查詢、制定冷熱資料生命週期分層策略及優化查詢引擎（Trino、Apache Pinot）資源配置，有效控管基礎設施營運成本。</li><li><b>資源定價模型與預算評估</b>：結合平台資源耗損數據與業務使用場景，建立標準化數據服務成本估算與商業定價模型，協助管理層評估新專案與外部技術合作的投資報酬率（ROI）。</li></ul></div>
+<div><h4>團隊組建、商業價值落地與 AI 工程</h4>
+<ul><li><b>團隊從零建制與職責分工</b>：從零建立分析團隊運作規範與職能標準，依商業分析與平台營運劃分團隊職責，並建立技術認證機制。</li><li><b>跨五大技術團隊的專案治理</b>：制定涵蓋產品（PM）、數據分析（DA）、資料工程（DE）、全端開發（Fullstack）與平台維運（SRE）的跨部門權責矩陣（RACI），統籌中台建設里程碑、風險控管與外部合作對接。</li><li><b>數據驅動業務增長與流失預警</b>：為客戶規劃前端行為埋點並主導使用者體驗（UX）漏斗分析，協助客戶識別並改善 2 個關鍵流失斷點。</li><li><b>會員分群建模與自動化標籤體系</b>：基於底層交易與行為數據，規劃並建置 RFM 價值分層、CAI（顧客活躍度指標）動態預警及會員生命週期（Life Cycle）模型，將複雜指標轉化為自動化行銷標籤，協助客戶識別潛在流失客群並執行分眾溝通。</li><li><b>生成式 AI 工作流落地</b>：導入大型語言模型（LLM）與 AI 自動化工具鏈，建立 AI 輔助數據異常診斷與 SQL 自動審計流程，實現日常數據維運與品質檢核自動化。</li></ul></div>
+</article>
+
+<article>
+<div>
+<div>
+<h3>全家便利商店</h3>
+<p>2023/06 – 2024/02</p>
+</div>
+<p>經營分析專員</p>
+</div>
+<div>
+<ul><li><b>營運策略分析</b>：針對公司營運策略議題進行拆解，整合問卷、發票、訂單等多元資料來源進行分析，並與行銷單位共同執行 A/B Test、訂定策略目標。</li><li><b>店鋪情報分析系統</b>：與東吳大學合作，針對 4,000 家分店、200 多項重要變數建構關聯性模型，並規劃為店鋪情報分析系統，協助業務單位評估分店選址、裝潢改建、新機器導入等關鍵決策。</li></ul></div>
+</article>
+
+<article>
+<div>
+<div>
+<h3>國泰集團 神坊資訊</h3>
+<p>2020/11 – 2023/05</p>
+</div>
+<p>商業分析師 &amp; 專案經理</p>
+</div>
+<div><h4>數據系統規劃與管理</h4>
+<ul><li><b>網站追蹤導入</b>：主導導入 Google Analytics，規劃點數與電商平台的完整事件追蹤。</li><li><b>行銷自動化導入</b>：推動導入 Appier、iKala、beBit 等行銷自動化工具，並規劃應用場景與效益分析。</li><li><b>多源資料整合</b>：整合點數、商品、訂單、會員、流量等資料源，提升決策速度與品質。</li><li><b>數據權限與內部培訓</b>：建立數據權限申請與審核流程，撰寫操作手冊並定期開設內部課程，推動部門以數據做決策。</li></ul></div>
+<div><h4>工作流程建立與管理</h4>
+<ul><li><b>部門工作流程</b>：設計部門工作管理流程，將專案管理方法應用於日常營運，並推廣至公司其他部門。</li><li><b>輕量化程式開發</b>：運用技術開發輕量化程式，提升同事 50% 以上的工作效率，並在行銷活動上增加 30% 的營收。</li></ul></div>
+<div><h4>商業分析與數據視覺化</h4>
+<ul><li><b>營運儀表板</b>：以視覺化工具為各單位建置營運儀表板，即時掌握關鍵指標。</li><li><b>市場趨勢分析</b>：定期分析市場趨勢，提供經營策略建議。</li><li><b>A/B Test</b>：規劃 A/B Test，並依測試結果提出行銷優化建議。</li></ul></div>
+<div><h4>會員經營與管理</h4>
+<ul><li><b>會員屬性貼標</b>：依會員瀏覽與訂單資料進行屬性貼標，並定期追蹤活躍程度，節省 30% 以上的行銷預算浪費。</li><li><b>廣告受眾名單</b>：利用網站造訪歷程收集會員名單，作為廣告投放的參考對象，提升 40% 以上的點擊率與轉換率。</li><li><b>會員移轉策略</b>：規劃會員移轉策略與行銷活動，在不同的點數生態系間進行轉換，大幅降低消費環境改變所造成的顧客流失。</li></ul></div>
+</article>
+
+<article>
+<div>
+<div>
+<h3>網路家庭 PChome</h3>
+<p>2018/07 – 2020/07</p>
+</div>
+<p>行銷數據組長 &amp; 專案經理</p>
+</div>
+<div><h4>專案管理／商業合作</h4>
+<ul><li><b>台新企業貸款區塊鏈合作案</b>：與銀行合作交換資料，共同開發貸款模型，協助供應商獲得更好的貸款條件。</li><li><b>Google RealShopper 合作案</b>：與 Google 及各品牌商合作，開發聯播網廣告新技術，獲得更精準的數據與廣告收入。</li><li><b>BRAVO iDEAS 影音導購合作案</b>：與創意點子合作，於網路轉播影片中同步出現商品牌卡，提升銷售業績。</li><li><b>商品／會員分類貼標專案</b>：根據會員搜尋與消費歷程，為商品與會員貼標，協助優化站內搜尋與商品推薦。</li><li><b>數位行銷工具導入</b>：推動導入 Salesforce、Appier、Feversocial 等數位行銷工具，並規劃應用場景與效益分析。</li></ul></div>
+<div><h4>行銷數據系統規劃與管理</h4>
+<ul><li><b>網站與 App 追蹤導入</b>：導入 Google Analytics 與 Firebase，分別規劃網站端與 App 端的電子商務事件。</li><li><b>數據知識管理</b>：建立數據使用規範與知識庫，並舉辦教育訓練，提升各部門的數據應用能力。</li></ul></div>
+<div><h4>營運分析與數據視覺化</h4>
+<ul><li><b>數據儀表板</b>：建置跨部門數據儀表板，提供各單位即時營運資訊。</li><li><b>市調洞察報告</b>：針對外部市調資料提出分析洞察報告，並與各單位討論執行方向與策略。</li><li><b>營運戰情室</b>：規劃建立營運戰情室，整合流量、商品、訂單、金流、倉庫、物流資訊，即時掌握完整營運狀況。</li><li><b>2019 數據創意大賽</b>：組隊運用全球用戶美妝資料進行分析與建模，規劃應用場景、成本效益與商業模式，榮獲「最佳企業獎」。</li></ul></div>
+</article>
+
+<article>
+<div>
+<div>
+<h3>東方線上消費者研究集團</h3>
+<p>2014/09 – 2018/04</p>
+</div>
+<p>資深研究員</p>
+</div>
+<div>
+<ul><li><b>市場調查專案</b>：執行質化與量化市場調查，從主題規劃、問卷設計、數據分析到報告撰寫；服務超過 30 位客戶，執行近 100 件專案。</li><li><b>消費者趨勢研究</b>：定期發表台灣市場主題調查，累計超過 10 篇文章，例如〈<a href="https://reurl.cc/11nYKD">自助旅遊的風潮 廉價航空的崛起</a>〉。</li></ul></div>
+</article>
+
+</main>
+
+<aside>
+<section>
+<h2>證照與獎項</h2>
+<div><p>PMP 國際專案管理師</p><p>Project Management Professional</p></div>
+<div><p>最佳企業獎</p><p>2019 數據創意大賽</p></div>
+</section>
+
+<section>
+<h2>學歷</h2>
+<div><p>銘傳大學</p><p>企業管理研究所</p></div>
+<div><p>銘傳大學</p><p>應用統計資訊學系</p></div>
+</section>
+</aside>
+</div>
+</div>
+</body>
+</html>
