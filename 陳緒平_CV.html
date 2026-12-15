@@ -86,6 +86,12 @@ main li{margin:3.2pt 0}
   aside,aside>section:only-child{grid-template-columns:1fr}
   aside>section:only-child>h2{grid-column:auto}
 }
+
+@media print{
+  main li{margin:2.4pt 0}
+  article{padding-bottom:18pt}
+  article>div:not(:first-child){margin-top:8pt}
+}
 </style>
 </head>
 <body>
@@ -105,6 +111,7 @@ main li{margin:3.2pt 0}
 </div>
 <div>
 <span>團隊領導與專案管理</span>
+<span>演算法與統計建模</span>
 <span>數據平台與工程</span>
 <span>數據治理與 AI 應用</span>
 <span>商業分析與會員經營</span>
@@ -139,6 +146,10 @@ main li{margin:3.2pt 0}
 <div>
 <h3>團隊領導與專案管理</h3>
 <ul><li>從零組建數據團隊，制定職能標準與分工機制</li><li>跨技術團隊專案治理（RACI）、里程碑與風險控管</li><li>數據與行銷系統導入（Appier、Salesforce、iKala 等）</li><li>跨產業合作案（台新銀行、Google、東吳大學）</li></ul>
+</div>
+<div>
+<h3>演算法與統計建模</h3>
+<ul><li>迴歸分析（多元線性迴歸、邏輯斯迴歸）</li><li>決策樹與集成學習（隨機森林、XGBoost）</li><li>K-Means 分群與客群區隔</li><li>統計檢定與關聯分析（ANOVA、相關分析）</li></ul>
 </div>
 <div>
 <h3>數據平台與工程</h3>
